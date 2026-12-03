@@ -1,0 +1,17 @@
+.{
+    .name = .wyvern,
+    .version = "0.0.1",
+    .dependencies = .{
+        .sdl3 = .{
+            .url = "git+https://codeberg.org/7Games/zig-sdl3?ref=master#df3b44de822a7eb1423eb427d253f329c6db6874",
+            .hash = "sdl3-0.2.6-NmT1QwkCLgA8NkVvBx4DcX2DSgNxpcDZK2L_BtZuEeQV",
+        },
+        .zopengl = .{
+            .url = "git+https://github.com/zig-gamedev/zopengl#3ae35b0baf11fb402c5d559715585bfb381ae63b",
+            .hash = "zopengl-0.6.0-dev-5-tnzwqkDgBbDbhJMhgzO_3aY8uRhMdZ5RjohIrvjevr",
+        },
+    },
+    .minimum_zig_version = "0.17.0",
+    .paths = .{""},
+    .fingerprint = 0xe46cbfc490bcf848,
+}
